@@ -1,0 +1,158 @@
+# 📘 FlipTech Pro Dashboard – Product Requirements Document (PRD)
+
+## 🧠 Overview
+
+The FlipTech Pro Dashboard is a client-facing project portal designed to automate the entire service delivery experience. From the moment a user submits a project inquiry, the dashboard is dynamically generated to onboard them, assign AI-powered agents, deliver progress updates, and manage all communications and deliverables in one centralized interface. This platform is ideal for scaling FlipTech's service-based operations without relying on manual project management.
+
+**Product Name:** FlipTech Pro Dashboard
+**Type:** Client-facing automated project workspace (SaaS-style)
+**Goal:** Replace manual client project management (emails, meetings, updates) with an AI-powered dashboard where clients can view their project status, receive deliverables, interact with AI agents, and request human support only when needed.
+
+**Users:** Clients who have hired FlipTech for projects (e.g., website, game, automation, design)
+
+---
+
+## 🎯 Core Goals
+
+* Automate client onboarding after form submission
+* Allow AI agents to handle project communication
+* Enable real-time project progress tracking
+* Provide access to deliverables & updates
+* Support client feedback & requests
+* Optional: Embed demos or staging links
+
+---
+
+## 🧩 Core Modules / Tabs
+
+### 1. 🚀 Onboarding Panel
+
+**Purpose:** Auto-generated upon form submission
+
+**Features:**
+
+* Project summary auto-generated from intake form
+* Welcome message from Project Manager Agent (text or video)
+* Timeline preview (Week 1, Week 2, etc.)
+* Personalized dashboard URL (e.g., flip.tech/pro/client-x)
+
+---
+
+### 2. 📆 Project Timeline Tab
+
+**Purpose:** Visual overview of project milestones and weekly breakdowns
+
+**Features:**
+
+* Display milestones by week
+* Color-coded status (To Do / In Progress / Done)
+* Option to add notes or comments per week
+
+---
+
+### 3. 🤖 Agent Chat Panel (Persistent)
+
+**Purpose:** Centralized messaging from agents to client
+
+**Features:**
+
+* Messages from PM Agent (e.g., "Here's your Week 2 update")
+* AI-generated video messages (optional, HeyGen-style)
+* Updates scheduled by cron job or manual trigger
+* Client can message back or request human support
+
+---
+
+### 4. 📁 Deliverables Tab
+
+**Purpose:** File delivery and version management
+
+**Features:**
+
+* Upload/download files (e.g., mockups, code, assets)
+* Notes with each file
+* Timeline of version updates
+* Optional: Demo/staging links embedded
+
+---
+
+### 5. 📝 Feedback Tab
+
+**Purpose:** Let clients give feedback asynchronously
+
+**Features:**
+
+* Thumbs up/down
+* Comment box
+* Buttons: "Approve", "Request Changes", "Request Meeting"
+* Feedback history log
+
+---
+
+### 6. 👥 Human Support Tab (Optional)
+
+**Purpose:** Escalate to real human project manager
+
+**Features:**
+
+* Schedule a call
+* Live chat (Tawk.to or Intercom style)
+* Message history
+
+---
+
+## 🧪 Flow Summary
+
+```
+User fills form on FlipTech site
+      ↓
+PM Agent spins up personalized dashboard
+      ↓
+Client receives welcome message & dashboard link
+      ↓
+Agent sends periodic updates & files
+      ↓
+Client gives feedback
+      ↓
+Project is completed or escalated
+```
+
+---
+
+## 🎨 Design Notes
+
+* Consistent with FlipTech brand (white background, green accent)
+* Minimalist, clean layout with modern UI components
+* Use subtle motion (slide-in, fade, loading bar) but avoid flashy animations
+
+---
+
+## ⚙️ Tech Suggestions
+
+* **Frontend:** React + Tailwind / ShadCN UI
+* **Backend:** Supabase (auth, database), N8N (agents), Firebase (file hosting)
+* **AI Tools:** OpenAI (chat), HeyGen (video), Cron jobs for automation
+
+---
+
+## 📌 MVP Scope
+
+1. Smart Intake → Dashboard Creation Flow
+2. Project Overview Page + Agent Chat
+3. File Upload/Deliverables Tab
+4. Timeline Progress Tab
+5. Feedback Input
+6. Cron-based agent messages (simulated at first)
+
+---
+
+## 📎 Future Add-ons
+
+* Project-level analytics (e.g., hours logged, time to deliver)
+* Payment & invoicing tab
+* Slack or Email integration for agent notifications
+* Client-side onboarding tutorials
+
+---
+
+Let us know when you're ready for UI wireframes, component library, or export to Replit/Figma!
